@@ -1,0 +1,55 @@
+{
+  "cookies": [
+    {
+      "name": ".AspNetCore.Antiforgery.9fXoN5jHCXs",
+      "value": "CfDJ8P-wY_cfB_9InDrhwe27h3MNFRt8LUfD-RESLXJ7AMqapKdeG412b9r0DzbE7i6tDJpFZv6Nrg6ZsmtI5xjuO0gfa9-JfuIHxBV8pYWXufVbrp9Tl9k-DIxomgOcY71tMfNaekm4vOHJK_xttE-pLhw",
+      "domain": "al-arise-qa-publicaccess.citigovcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "ai_user",
+      "value": "Gmt2fBRZaawOc2Cl2Vhj1r|2025-12-18T18:36:20.868Z",
+      "domain": "al-arise-qa-publicaccess.citigovcloud.com",
+      "path": "/",
+      "expires": 1797618980.869204,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "FHsZyvvjdHJvDgpuA5I3iJ|1766082981085|1766082981085",
+      "domain": "al-arise-qa-publicaccess.citigovcloud.com",
+      "path": "/",
+      "expires": 1766084781.086225,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": ".AspNetCore.Cookies",
+      "value": "CfDJ8P-wY_cfB_9InDrhwe27h3NfIjKFoaL3MpjqKnwKBOQoWeaGd0Iw-8v6T6Pxp_nv14utq3YW9VhfUXHnyRG6aEvqnzs1PvSVKM14Qx3HUxnxd_cUhLbvyE9MM5rSh0veBKlgkgV7Xl9iatbi7WVcnbyqvTPcOgBPN1g9DbIzSPbUKlDg86Icj_KonPP9t8R4CjkZb-n4P0MG0wydqR8fGmwn_Ifl3HdP_c8RzvdKwOUa9eczBfKUT-eeL2K3UUoZvgbksX2MQ9HMxhekl5tVYUJeM9nHm-u-v_isrnlT6OR3K0ABT7WNWjAOh4ooy-UqG1kAhNDO8Tiji6QUv-dEICmFFyLeNWtVhbH4Se26SSLCZEJjSc4Vd4x3YPyCyUn569fsiegS8IEzCcH_IePI_KOawvNQv2wh7t1kaWcsR6uHokBIo4Ie0ubnR6WmAqLL_hD8XF2bMhU9g35rUyhcgG4394S_yWzpey1jVF-xrEvAWPjxZe4tInTZbegshT5xvp7l1G1Wperv_sx5wd-Hz5d8nFA8FJUkrJc7OsvCPRp2N2_KXjvpkVNzVEWs-cP3q_gUKNs2k4U--9JVWoJdZjuAJNCk8kGGWqPnBdb56C8jvMdAcT4zGed5OOIMz1F5yKaztkdlRWM5Sl5b6uQqxsYiJPE-1dQyNT9GSt7rzEMU6ByceoDyQ6KUDDhEGxY4TVe3XzzO1Il0GI3JLPXtUKUzE0kd4Elgq40_5unyxq9hhjDUmsQSVWqqT8a4Q1vEwI1s8ngNVZ34NSmcMV_gJ8QqYbZbP8ujm3pVtOJtxFdQ1dsEi039Q-2JMiSSYp8FQvbfUUHrBVZdFZ0uGXXgeEuMRUMuIv37qZzpeI4AmLuze7BWc5yuLojk9zSZG9hkAieWS6yyEt4n_QZMpaeC5hRDX9Ht1o_4_RrVpXcEqRbE7vcMjnGheX2sJwM_5COk4Ov8k-4lw1d70dsqq61K6DaW1UCWkOWj5lhaH7UYLN_LQBfgCpJmRQP1ZoADZvo8QF5h8eAeX2dd5RMzCc_5rVzCWFGV4BxBMoc7d2TMlEnewuOs7iOzDREXCRDBlvpQkw",
+      "domain": "al-arise-qa-publicaccess.citigovcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://al-arise-qa-publicaccess.citigovcloud.com",
+      "localStorage": [
+        {
+          "name": "logoutOnClose",
+          "value": "false"
+        }
+      ]
+    }
+  ]
+}

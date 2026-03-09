@@ -1,0 +1,31 @@
+[
+{
+"username" : "TrialCenter456@sharklasers.com",
+"EmailIDforThirdParty" : "TrialCenter456",
+"password" : "Pass@123",
+"providerName" : "Karl mathew ",
+"FirstName": "mathew",
+"LastName": "Karl",
+"DateOfBirth": "01/08/1988",
+"Gender": "Male",
+"LicenseName": "TrialCenter456",
+
+
+"URL": "https://al-arise-qa-publicaccess.citigovcloud.com/Account/Login?ReturnUrl=%2FAccount%2FLogOff"
+
+},
+
+{
+"username" : "TrialCenter468@sharklasers.com",
+"EmailIDforThirdParty" : "TrialCenter468",
+"password" : "Pass@123",
+"providerName" : "Carry Jim ",
+"FirstName": "Jim",
+"LastName": "Carry",
+"DateOfBirth": "02/09/1995",
+"Gender": "Male",
+"LicenseName": "TrialCenter468",
+
+"URL": "https://al-arise-qa-publicaccess.citigovcloud.com/Account/Login?ReturnUrl=%2FAccount%2FLogOff"
+}
+]
